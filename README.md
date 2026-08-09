@@ -1,30 +1,34 @@
-# Diploma CSE 7th Semester Exam Suggestion & Question Bank 2026
+# Diploma in CST 6th Semester Exam Suggestion & Question Bank 2026
 
-**Free Diploma in Computer Science and Engineering (CSE) 7th Semester Exam Preparation Materials**
+**Free Diploma in Computer Science and Technology (CST) 6th Semester Exam Preparation Materials**
 
 ## What's Inside
 
-This repository contains curated **Diploma CSE 7th Semester exam suggestions**, **question banks**, and **super suggestions** for the 2026 examination cycle. All materials are organized by subject for easy access during exam preparation.
+This repository contains curated **Diploma CST 6th Semester exam suggestions** and **question banks** for the 2026 examination cycle. All materials are organized by subject for easy access during exam preparation.
 
 ### Subjects Covered
 
-| Subject Code | Subject Name | File Type |
-|-------------|-------------|-----------|
-| 28571 | Digital Marketing Technique | Super Suggestion PDF, DOCX |
-| - | Apps Development Project | Question Bank PDF |
-| - | Cyber Security & Ethics | Question Bank PDF |
-| - | Innovation & Entrepreneurship | Question Bank PDF |
-| - | Multimedia & Animation | Question Bank PDF |
-| - | Network Administration & Services | Question Bank PDF |
+| Subject | File Type |
+|---------|-----------|
+| Computer Networking | Suggestion Images |
+| Database Management System | Suggestion Images |
+| Industrial | Suggestion Images |
+| IoT System & Sensor | Suggestion Images |
+| Microcontroller | Suggestion Images |
+| Principle Of Marketing | Suggestion Images |
+| Surveillance Security System | Suggestion Images |
 
 ### File Structure
 
 ```
 diploma_cse_xm_suggestion/
-├── Digital_Marketing_Technique_28571_Super_Suggestion.pdf
-├── Digital_Marketing_Technique_28571_Super_Suggestion-3.pdf
-├── (Digital Marketing Technique - 28571).docx
-├── (Digital Marketing Technique - 28571).pdf
+├── Computer Networking/
+├── Database Management System/
+├── Industrial/
+├── IoT System & Sensor/
+├── Microcontroller /
+├── Principle Of Marketing/
+├── Surveillance Security System/
 └── qsn bank/
     ├── Apps Development Project.pdf
     ├── Cyber Security & Ethics.pdf
@@ -36,28 +40,24 @@ diploma_cse_xm_suggestion/
 
 ## How to Use
 
-1. **Download** the relevant PDF or DOCX file for your subject
-2. **Review** the super suggestion for Digital Marketing Technique (Code: 28571)
+1. **Download** the relevant subject folder for your exam preparation
+2. **Review** the suggestion images for each subject
 3. **Practice** with question bank materials from the `qsn bank` folder
-4. **Cross-reference** topics across multiple files for comprehensive preparation
+4. **Cross-reference** topics across multiple subjects for comprehensive preparation
 
 ## Features
 
 - **Exam-focused content**: All materials are curated based on previous exam patterns
-- **Multiple formats**: PDF and DOCX versions available for Digital Marketing Technique
+- **Subject-wise organization**: Easy navigation through semester subjects
 - **Question banks**: Comprehensive topic-wise questions for each subject
 - **Free access**: No registration required, completely open source
 
 ## Exam Preparation Tips
 
-- Start with the **Super Suggestion** files for topic prioritization
+- Start with the **Suggestion** files for topic prioritization
 - Use **Question Bank** PDFs for practicing important questions
 - Focus on high-weightage topics marked in bold
 - Revise all subjects at least 2-3 times before the exam
-
-## Contribution
-
-Found a mistake or want to add more materials? Feel free to open an issue or submit a pull request.
 
 ## Disclaimer
 
@@ -69,6 +69,6 @@ MIT License - Feel free to use and share these materials with fellow students.
 
 ---
 
-**Keywords**: Diploma in CSE, Diploma in Computer Science and Engineering, 7th Semester Exam Suggestion, CSE Exam Suggestion 2026, Question Bank, Diploma CSE Question Bank, Digital Marketing Technique 28571, Apps Development Project, Cyber Security and Ethics, Innovation and Entrepreneurship, Multimedia and Animation, Network Administration and Services, BTEB Exam Suggestion, Diploma Engineering Exam Preparation, CSE 7th Semester, Diploma Exam Preparation, Free Study Materials, Bangladesh Technical Education Board
+**Keywords**: Diploma in CST, Diploma in Computer Science and Technology, 6th Semester Exam Suggestion, CST Exam Suggestion 2026, Question Bank, Diploma CST Question Bank, Computer Networking, Database Management System, IoT, Microcontroller, Surveillance Security System, BTEB Exam Suggestion, Diploma Engineering Exam Preparation, CST 6th Semester, Diploma Exam Preparation, Free Study Materials, Bangladesh Technical Education Board
 
-**Tags**: `diploma` `cse` `exam-suggestion` `question-bank` `7th-semester` `study-materials` `bteb` `diploma-engineering` `bangladesh` `education` `pdf` `free-download`
+**Tags**: `diploma` `cst` `exam-suggestion` `question-bank` `6th-semester` `study-materials` `bteb` `diploma-engineering` `bangladesh` `education` `pdf` `free-download`
